@@ -1052,7 +1052,7 @@ document.addEventListener('DOMContentLoaded', async function () {
           ['monthly', 'quarterly', 'yearly'].includes(planInterval)
         ) {
           const response = await fetch(
-            'https://api.thereviewdirectory.com/chargebee/checkout-new-subscription',
+            'https://api.reviewplanner.com/chargebee/checkout-new-subscription',
             {
               method: 'POST',
               headers: {
