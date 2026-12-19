@@ -1052,7 +1052,7 @@ document.addEventListener('DOMContentLoaded', async function () {
           ['monthly', 'quarterly', 'yearly'].includes(planInterval)
         ) {
           const response = await fetch(
-            'https://thereviewplanner-api-npfcm.ondigitalocean.app/chargebee/checkout-new-subscription',
+            'https://api.thereviewdirectory.com/chargebee/checkout-new-subscription',
             {
               method: 'POST',
               headers: {
